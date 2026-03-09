@@ -1,3 +1,4 @@
 <?php
 
-echo "Initialisation du projet effectuée avec succès !!!";
+header('Location: /public/index.html');
+exit();
